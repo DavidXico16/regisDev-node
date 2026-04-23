@@ -11,6 +11,12 @@ app.use(express.json());
 app.use('/', regisDevRouter);
 
 // Iniciar servidor
-app.listen(PORT, () => {
+/*app.listen(PORT, () => {
+  console.log(`Servidor corriendo en el puerto ${PORT}`);
+});
+*/
+
+// EC2
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`Servidor corriendo en el puerto ${PORT}`);
 });
